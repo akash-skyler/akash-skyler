@@ -1,6 +1,6 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="assets/hero-banner.png" width="100%" alt="Akash - Backend and AI Engineering"/>
+\<img src="assets/hero-banner.png" width="100%" alt="Akash - Backend and AI Engineering"/>
 
 # AKASH MAHENDARKAR
 
@@ -12,7 +12,7 @@ Building scalable systems. Exploring intelligent applications. Engineering what'
 
 [GitHub](https://github.com/akash-skyler) · [LinkedIn](https://www.linkedin.com/in/akashmahe/)
 
-</div>
+\</div>
 
 ---
 
@@ -55,29 +55,37 @@ engineer = AkashMahendarkar()
 
 ## `02` / TECHNOLOGY ECOSYSTEM
 
+\<div align="center">
+
 ### BACKEND ENGINEERING
-`Python` · `FastAPI` · `Redis`
+
+**PYTHON** · **FASTAPI** · **REDIS**
 
 ### DATABASE & API DEVELOPMENT
-`Microsoft SQL Server` · `SQL` · `REST APIs` · `Swagger` · `OpenAPI` · `Postman`
+
+**MICROSOFT SQL SERVER** · **SQL** · **REST APIs** · **SWAGGER** · **OPENAPI** · **POSTMAN**
 
 ### DEVELOPMENT & TOOLS
-`Git` · `GitHub` · `GitLab` · `Linux` · `VS Code`
+
+**GIT** · **GITHUB** · **GITLAB** · **LINUX** · **VS CODE**
 
 ### CURRENTLY EXPLORING
-`Generative AI` · `LLM Applications` · `Docker` · `AWS`
+
+**GENERATIVE AI** · **LLM APPLICATIONS** · **DOCKER** · **AWS**
+
+\</div>
 
 ## `03` / ENGINEERING HIGHLIGHTS
 
-| Engineering area | Experience |
-|---|---|
-| REST API Development | 100+ enterprise API endpoints |
-| Backend Framework | Python, FastAPI |
-| Task Processing | Redis queues, priorities and execution workflows |
+| Engineering area      | Experience                                                                       |
+| --------------------- | -------------------------------------------------------------------------------- |
+| REST API Development  | 100+ enterprise API endpoints                                                    |
+| Backend Framework     | Python, FastAPI                                                                  |
+| Task Processing       | Redis queues, priorities and execution workflows                                 |
 | Database Optimization | Reduced a data insertion operation from approximately 40 minutes to 1.96 seconds |
-| API Documentation | Swagger, OpenAPI, Postman |
-| Deployment Exposure | Linux, Nginx, Uvicorn |
-| Version Control | Git, GitHub, GitLab |
+| API Documentation     | Swagger, OpenAPI, Postman                                                        |
+| Deployment Exposure   | Linux, Nginx, Uvicorn                                                            |
+| Version Control       | Git, GitHub, GitLab                                                              |
 
 ### Redis-Powered Task Processing
 
@@ -91,42 +99,73 @@ Worked with background task-processing workflows using Redis, including:
 
 ## `04` / SELECTED PROJECTS
 
-### AI Scanner
+\<div align="center">
 
-**Android Application · In Development**
+\<table> \<tr> \<td width="50%" valign="top">
+
+\<h3 align="center">AI Scanner\</h3>
+
+\<p align="center">
+
+\<strong>ANDROID APPLICATION · IN DEVELOPMENT\</strong>
+
+\</p>
 
 A document-scanning application focused on PDF scanning and signing.
 
 **Project focus**
+
 - Android application development
 - Document scanning workflows
 - PDF functionality
 - User-focused application design
 
-[View AI Scanner Privacy Repository →](https://github.com/akash-skyler/aiscanner-privacy)
+\<p align="center"> \<a href="[https://github.com/akash-skyler/aiscanner-privacy](https://github.com/akash-skyler/aiscanner-privacy)">View Privacy Repository →\</a> \</p>
 
-### Enterprise Backend Engineering
+\</td>
+\<td width="50%" valign="top">
 
-**Python · FastAPI · Redis · SQL Server**
+\<h3 align="center">Enterprise Backend Engineering\</h3>
+
+\<p align="center">
+
+\<strong>PYTHON · FASTAPI · REDIS · SQL SERVER\</strong>
+
+\</p>
 
 Professional backend engineering experience involving enterprise systems and data processing.
 
 **Engineering focus**
+
 - 100+ REST API endpoints
 - Redis-based background processing
 - SQL Server operations
 - Database performance optimization
 - API documentation and testing
 
+\<p align="center">
+\<strong>Enterprise Engineering Experience\</strong>
+\</p>
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
 More practical backend and AI application projects will be added as they evolve.
 
 ## `05` / GITHUB ACTIVITY
 
-My GitHub profile provides the live contribution calendar, public repositories and development activity.
+My GitHub profile provides access to my public repositories, contribution calendar and development activity.
 
-- [Explore my repositories](https://github.com/akash-skyler?tab=repositories)
-- [View my contribution activity](https://github.com/akash-skyler)
-- [Explore my GitHub profile](https://github.com/akash-skyler)
+\<div align="center">
+
+[**EXPLORE MY REPOSITORIES →**](https://github.com/akash-skyler?tab=repositories)
+
+[**VIEW MY GITHUB ACTIVITY →**](https://github.com/akash-skyler)
+
+\</div>
 
 ## `06` / CURRENT DIRECTION
 
@@ -146,7 +185,7 @@ AI ENGINEERING
 
 ## `07` / CONNECT
 
-<div align="center">
+\<div align="center">
 
 Interested in backend engineering, AI applications and building impactful software.
 
@@ -154,6 +193,6 @@ Interested in backend engineering, AI applications and building impactful softwa
 
 **ENGINEER. EXPLORE. BUILD.**
 
-<sub>Designed and continuously evolving by Akash Mahendarkar.</sub>
+\<sub>Designed and continuously evolving by Akash Mahendarkar.\</sub>
 
-</div>
+\</div>
