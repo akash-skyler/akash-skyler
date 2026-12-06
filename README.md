@@ -14,13 +14,22 @@
 
 <br>
 
-<a href="https://akash-skyler.github.io/">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-Visit_Website-e6b85c?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Explore Portfolio">
-</a>
 
-<a href="https://akash-skyler.github.io/public/resume/Akash_Mahendrakar_Resume_ATS.pdf">
-  <img src="https://img.shields.io/badge/VIEW_RESUME-Download-6db3ff?style=for-the-badge&logo=adobeacrobatreader&logoColor=black" alt="View Resume">
-</a>
+<table align="center" border="0">
+  <tr>
+    <td align="center">
+      <a href="https://akash-skyler.github.io/">
+        <img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-Visit_Website-E6B85C?style=for-the-badge&logo=googlechrome&logoColor=111111" alt="Explore Portfolio">
+      </a>
+    </td>
+    <td align="center">
+      <a href="https://akash-skyler.github.io/public/resume/Akash_Mahendrakar_Resume_ATS.pdf">
+        <img src="https://img.shields.io/badge/VIEW_RESUME-Download_Resume-E6B85C?style=for-the-badge&logo=adobeacrobatreader&logoColor=111111" alt="View Resume">
+      </a>
+    </td>
+  </tr>
+</table>
+
 
 <br><br>
 
