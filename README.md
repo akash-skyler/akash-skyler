@@ -4,6 +4,7 @@
 <img src="assets/hero-banner.png" width="100%" alt="Akash Mahendrakar - Python Backend Developer and AI Engineer">
 
 # Akash Mahendrakar
+<h1>Akash Mahendrakar</h1>
 
 <p align="center">
   <img
