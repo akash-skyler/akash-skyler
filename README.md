@@ -5,9 +5,12 @@
 
 # Akash Mahendrakar
 
-<a href="https://akash-skyler.github.io/">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=21&duration=70&pause=1300&color=E6B85C&center=true&vCenter=true&width=750&lines=AI+Engineer;Python+Backend+Developer;Generative+AI+and+RAG;LLM+and+MCP+Integrations;FastAPI+and+REST+APIs;Redis+Job+Queues;AWS+and+Docker" alt="AI Engineer | Python Backend Developer | Generative AI and RAG | LLM and MCP Integrations | FastAPI and REST APIs | Redis Job Queues | AWS and Docker">
-</a>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=28&duration=70&pause=1300&color=E6B85C&center=true&vCenter=true&width=850&height=55&lines=AI+Engineer;Python+Backend+Developer;Generative+AI+and+RAG;LLM+and+MCP+Integrations;FastAPI+and+REST+APIs;Redis+Job+Queues;AWS+and+Docker"
+    alt="AI Engineer | Python Backend Developer | Generative AI and RAG | LLM and MCP Integrations | FastAPI and REST APIs | Redis Job Queues | AWS and Docker"
+  />
+</p>
 
 <br>
 
